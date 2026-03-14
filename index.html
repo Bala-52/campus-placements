@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Placement Portal - Your Career Starts Here</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-graduation-cap"></i>
+                <span>PlacementHub</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#drives" class="nav-link">Placement Drives</a></li>
+                <li><a href="#resources" class="nav-link">Resources</a></li>
+                <li><a href="#stats" class="nav-link">Statistics</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-outline" id="loginBtn">Login</button>
+                <button class="btn btn-primary" id="registerBtn">Register</button>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Your Gateway to <span class="highlight">Dream Career</span></h1>
+                <p class="hero-subtitle">Connect with top recruiters, prepare for interviews, and track your placement journey all in one place.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-large btn-primary">Get Started</button>
+                    <button class="btn btn-large btn-outline">Watch Demo</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p>Students Placed</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>150+</h3>
+                        <p>Companies</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>12 LPA</h3>
+                        <p>Avg Package</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card card-1">
+                    <i class="fas fa-briefcase"></i>
+                    <p>New Opportunity</p>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-check-circle"></i>
+                    <p>Interview Cleared</p>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-graduation-cap"></i>
+                    <p>Skills Growing</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Placement Drives Section -->
+    <section class="section drives-section" id="drives">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Upcoming Placement Drives</h2>
+                <p class="section-subtitle">Don't miss out on these amazing opportunities</p>
+            </div>
+
+            <div class="filter-bar">
+                <input type="text" class="search-input" id="searchDrives" placeholder="Search companies...">
+                <select class="filter-select" id="filterPackage">
+                    <option value="all">All Packages</option>
+                    <option value="high">10+ LPA</option>
+                    <option value="medium">5-10 LPA</option>
+                    <option value="entry">Below 5 LPA</option>
+                </select>
+                <select class="filter-select" id="filterRole">
+                    <option value="all">All Roles</option>
+                    <option value="software">Software</option>
+                    <option value="data">Data Science</option>
+                    <option value="analyst">Analyst</option>
+                </select>
+            </div>
+
+            <div class="drives-grid" id="drivesGrid">
+                <!-- Drive cards will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="section resources-section" id="resources">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Preparation Resources</h2>
+                <p class="section-subtitle">Everything you need to crack your dream job</p>
+            </div>
+
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Coding Practice</h3>
+                    <p>1000+ coding problems with solutions</p>
+                    <a href="https://leetcode.com/accounts/login/" class="resource-link">Start Practicing <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h3>Mock Interviews</h3>
+                    <p>Practice with AI and peer interviews</p>
+                    <a href="https://www.lockedinai.com/ai-copilot" class="resource-link">Book Session <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Resume Builder</h3>
+                    <p>Create ATS-friendly resumes in minutes</p>
+                    <a href="https://www.overleaf.com/" class="resource-link">Build Resume <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Aptitude Tests</h3>
+                    <p>Quantitative, logical, and verbal reasoning</p>
+                    <a href="https://www.indiabix.com/" class="resource-link">Take Test <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Interview Experiences</h3>
+                    <p>Read real experiences from seniors</p>
+                    <a href="#" class="resource-link">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Study Materials</h3>
+                    <p>Subject notes and reference materials</p>
+                    <a href="#" class="resource-link">Access Library <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="section stats-section" id="stats">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Placement Statistics</h2>
+                <p class="section-subtitle">Our track record speaks for itself</p>
+            </div>
+
+            <div class="stats-content">
+                <div class="stats-chart">
+                    <canvas id="placementChart"></canvas>
+                </div>
+                <div class="stats-highlights">
+                    <div class="highlight-card">
+                        <i class="fas fa-trophy"></i>
+                        <h3>95%</h3>
+                        <p>Placement Rate</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-dollar-sign"></i>
+                        <h3>45 LPA</h3>
+                        <p>Highest Package</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-building"></i>
+                        <h3>Top Companies</h3>
+                        <p>Google, Microsoft, Amazon</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="top-recruiters">
+                <h3>Our Top Recruiters</h3>
+                <div class="recruiter-logos">
+                    <div class="logo-item">Google</div>
+                    <div class="logo-item">Microsoft</div>
+                    <div class="logo-item">Amazon</div>
+                    <div class="logo-item">TCS</div>
+                    <div class="logo-item">Infosys</div>
+                    <div class="logo-item">Wipro</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Have questions? We're here to help!</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>123 University Road, Campus Area<br>City, State 123456</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+91 9876543210<br>Mon-Fri, 9AM-6PM</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>placement@university.edu<br>support@placementhub.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" class="form-input" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-input" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-input" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-input" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-graduation-cap"></i> PlacementHub</h3>
+                    <p>Empowering students to achieve their career goals through comprehensive placement support.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#drives">Placement Drives</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                        <li><a href="#stats">Statistics</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Coding Practice</a></li>
+                        <li><a href="#">Mock Interviews</a></li>
+                        <li><a href="#">Resume Builder</a></li>
+                        <li><a href="#">Study Materials</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get placement updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PlacementHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeLoginModal">&times;</span>
+            <h2>Login to PlacementHub</h2>
+            </html>
